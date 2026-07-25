@@ -1,0 +1,27 @@
+flowchart TD
+    subgraph Workflow[Developer Workflow]
+        Developer[Developer]
+        SourceCode[Source Code]
+        Build[Build]
+        Artifact[Artifact]
+        Deploy[Deploy]
+
+        Developer --> SourceCode --> Build --> Artifact --> Deploy
+    end
+
+    subgraph Compiled[Compiled Languages]
+        CompiledSource[Source Code]
+        Compiler[Compiler]
+        Executable[Executable / Bytecode]
+        RunCompiled[Run]
+
+        CompiledSource --> Compiler --> Executable --> RunCompiled
+    end
+
+    subgraph Interpreted[Interpreted Languages]
+        InterpretedSource[Source Code]
+        Interpreter[Interpreter / Runtime]
+        RunInterpreted[Run]
+
+        InterpretedSource --> Interpreter --> RunInterpreted
+    end
