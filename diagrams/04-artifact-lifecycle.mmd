@@ -1,0 +1,19 @@
+flowchart TD
+    Developer[Developer]
+    SourceCode[Source Code]
+    Build[Build]
+    Artifact[Artifact]
+    Repository[Artifact Repository]
+    Deployment[Deployment]
+    Production[Production]
+
+    Developer --> SourceCode --> Build --> Artifact --> Repository --> Deployment --> Production
+
+    subgraph Promotion[Promotion Across Environments]
+        Dev[Development]
+        Test[Testing]
+        Staging[Staging]
+        Prod[Production]
+    end
+
+    Artifact --> Dev --> Test --> Staging --> Prod
